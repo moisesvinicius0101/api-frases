@@ -51,7 +51,4 @@ A documentação interativa da API pode ser acedida em `/docs` (Swagger UI).
 | **PUT** | `/quotes/{quote_id}` | Atualiza os dados de uma frase existente pelo ID. |
 | **DELETE** | `/quotes/{quote_id}` | Remove uma frase do sistema pelo ID. |
 
-[img]()
-├── requirements.txt # Lista de dependências
-├── .gitignore       # Arquivos ignorados pelo Git (venv, etc)
-└── README.md        # Documentação do projeto
+![img](https://github.com/moisesvinicius0101/api-frases/blob/main/img.png)
